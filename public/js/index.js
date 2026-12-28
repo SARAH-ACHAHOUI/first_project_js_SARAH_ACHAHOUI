@@ -9,6 +9,8 @@ if (via == "exit") {
     prompt("signing up, logging in, or changing the password ,or exit")
 }else if (via == "signing up") {
     alert("welcome")
+}else{
+    alert("❗ERROR❗")
 }
 while (true) {
     let n = prompt("kteb smitek kamla :")
@@ -22,7 +24,7 @@ while (true) {
         alert("khassa lkmala tkon sghiraa")
     }else if (n.length<5) {
         alert("makhshach tkon sgher mn 5 tl7orof")
-    }else if (n.match(/\d/g) || (/^[a-zA-Z0-9].*[a-zA-Z0-9]$/i.test(n))) {
+    // }else if (n.match(/\d/g) || (/^[a-zA-Z0-9].*[a-zA-Z0-9]$/i.test(n))) {
         alert("makhasshach tkon fiha special characters")
 }
 console.log(n);
@@ -39,7 +41,7 @@ while (true) {
     alert("khass l7orof ikono sghar")
 }else if (e.length<10) {
         alert("makhshach tkon sgher mn 10 tl7orof")
-}else if ((/^[a-zA-Z0-9].*[a-zA-Z0-9]$/e.test(e)) || !e.includes("@") ) {
+// }else if ((/^[a-zA-Z0-9].*[a-zA-Z0-9]$/e.test(e)) || !e.includes("@") ) {
     alert("rah mafihach @")
 }
 console.log(e);
@@ -72,6 +74,36 @@ while (true) {
 }
 break
 }
+if (via == "log in") {
+    alert("mar7ba bik f log in")
+}else{
+    alert("❗ERROR❗")
+}
+while (true) {
+    let email = prompt("kteb dak email")
+    if (e == email) {
+        alert("mar7baaa bik")
+    }else{
+        alert ("had l email mkaynch")
+    }
+    break
+}
+if (via == "log in") {
+    alert("mar7ba bik f log in")
+}else{
+    alert("❗ERROR❗")
+}
+while (true) {
+    let password = prompt("kteb dak password")
+    if (p == password) {
+        alert("mar7baaa bik")
+    }else{
+        alert ("had l password mkaynch")
+    }
+    break
+}
+
+
 
 //         * If the user chooses to sign up, here are the details they must enter:
 //      ~       # Name (Full):
@@ -95,7 +127,7 @@ break
 //             - Verify that only digits are entered.
 //             - Do not save the Age if it has 0 characters, or if it has 3 characters or more.
 
-//             # Password:
+//  ~           # Password:
 //             - Check for leading or trailing spaces.
 //             - Do not save the Password if it has spaces in the middle.
 //             - Require at least one special character from the set: ["@", "#", "-", "+", "*", "/"].
