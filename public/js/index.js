@@ -25,6 +25,8 @@ while (true) {
     }else if (n.match(/\d/g) || (/^[a-zA-Z0-9].*[a-zA-Z0-9]$/i.test(n))) {
         alert("makhasshach tkon fiha special characters")
 }
+console.log(n);
+
 break
 }
 while (true) {
@@ -40,11 +42,36 @@ while (true) {
 }else if ((/^[a-zA-Z0-9].*[a-zA-Z0-9]$/e.test(e)) || !e.includes("@") ) {
     alert("rah mafihach @")
 }
+console.log(e);
 
 break
 }
+while (true) {
+    let a = prompt("kteb age dyalk :")
+    if (a == '') {
+       alert("kteb age ")
+    }else if (a == ' ') {
+        alert("mymknch ikon fih space")
+}else if (!a.match(/\d/g)) {
+    alert("khassek tktb gir l2ar9am")
+}else if (e > 0 || e.length > 3) {
+    alert("maymknch !!")
+}
+console.log(a);
 
-
+break
+}
+while (true) {
+    let p = prompt("kteb password dyalek :")
+    if (p == '') {
+       alert("rak khlitiha khawya!")
+}else if (p == ' ') {
+    alert("maymknch lpassword ikon fih space")
+}else if (p.length <= 8) {
+    alert9("makhasch password ikon sgher mn 8 characters")
+}
+break
+}
 
 //         * If the user chooses to sign up, here are the details they must enter:
 //      ~       # Name (Full):
@@ -55,7 +82,7 @@ break
 //             - Do not save the Name if it has less than 5 characters (excluding spaces).
 //             - Do not save the Name if it contains numbers, "@", or similar special characters.
 
-//             # Email:
+//  ~           # Email:
 //             - Check for leading or trailing spaces.
 //             - Convert all letters to lowercase.
 //             - Do not save the Email if it has spaces in the middle.
@@ -63,7 +90,7 @@ break
 //             - Do not save the Email if it does not contain exactly one "@" symbol.
 //             - Ensure the email is unique.
 
-//             # Age:
+//  ~           # Age:
 //             - Check for leading, trailing, or middle spaces.
 //             - Verify that only digits are entered.
 //             - Do not save the Age if it has 0 characters, or if it has 3 characters or more.
