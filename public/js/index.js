@@ -98,7 +98,7 @@ while (true) {
     if (p == password) {
         alert("mar7baaa bik")
     }else{
-        alert ("had l password mkaynch")
+        alert ("had l password dyalk mkaynch")
     }
     break
 }
