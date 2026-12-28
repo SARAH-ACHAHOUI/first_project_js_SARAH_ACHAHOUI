@@ -13,7 +13,7 @@ if (via == "exit") {
 while (true) {
     let n = prompt("kteb smitek kamla :")
     if (n == '') {
-       alert("rak khlitia khawya!")
+       alert("rak khlitiha khawya!")
     }else if (n == ' ') {
         alert("darti fiha espace")
     }else if (n != n.charAt(0).toUpperCase(0)) {
@@ -27,7 +27,22 @@ while (true) {
 }
 break
 }
+while (true) {
+    let e = prompt("kteb email dyalk :")
+    if (e == '') {
+       alert("rak khlitiha khawya!")
+    }else if (e == ' ') {
+        alert("darti fiha espace")
+}else if (e != e.toLowerCase()) {
+    alert("khass l7orof ikono sghar")
+}else if (e.length<10) {
+        alert("makhshach tkon sgher mn 10 tl7orof")
+}else if ((/^[a-zA-Z0-9].*[a-zA-Z0-9]$/e.test(e)) || !e.includes("@") ) {
+    alert("rah mafihach @")
+}
 
+break
+}
 
 
 
